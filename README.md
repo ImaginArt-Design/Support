@@ -33,25 +33,4 @@
 
 ---
 
-## 🚀 Activation de votre clé Web3Forms (100% Gratuit)
 
-1. Rendez-vous sur : [https://web3forms.com/](https://web3forms.com/)
-2. Saisissez votre adresse : `laabidi.cloud@gmail.com`
-3. Cliquez sur **"Create Access Key"**
-4. Vous recevrez instantanément votre clé par e-mail.
-5. Ouvrez le fichier `index.html` et collez votre clé à la ligne :
-   ```html
-   <input type="hidden" name="access_key" id="web3formsKey" value="VOTRE_CLE_ICI">
-   ```
-*(Une clé de test est déjà active par défaut).*
-
----
-
-## 🌐 Déploiement GitHub Pages & Linktree
-
-1. Créez un dépôt GitHub `Feedback` ou `Support`.
-2. Poussez le contenu de ce dossier et activez GitHub Pages (Settings > Pages > main).
-3. URL finale : `https://imaginart-design.github.io/Feedback/`
-4. Ajoutez le lien dans votre Linktree (`linktr.ee/imagin.art`) :
-   * **Titre** : `Support & Suggestions (Suite & Wlidi)`
-   * **URL** : `https://imaginart-design.github.io/Feedback/`
