@@ -11,10 +11,12 @@ document.addEventListener('DOMContentLoaded', () => {
         fr: {
             heroPill: "Centre de Contact Technique",
             heroTitle: "Assistance, Retours &amp; Suggestions",
-            heroSubtitle: "Formulaire officiel de transmission pour Imagin'Art Suite, Wlidi et nos solutions logicielles. Vos retours sont directement traités par le concepteur.",
+            heroSubtitle: "Formulaire officiel de transmission pour Imagin'Art Suite, Pack 3D, Wlidi et nos solutions logicielles. Vos retours sont directement traités par le concepteur.",
             step1Label: "Sélectionnez le projet concerné",
             tagExtension: "Illustrator",
             suiteDesc: "Extension d'automatisation prépresse, imposition &amp; repères.",
+            tagPack3d: "Packaging 3D",
+            pack3dDesc: "Gabarits d'emballages sur mesure et rendu 3D temps réel dans Illustrator.",
             tagDesktop: "Portable",
             wlidiDesc: "Application de saisie vocale des notes Massar pour enseignants.",
             otherTitle: "Autre Projet / Idée",
@@ -44,22 +46,11 @@ document.addEventListener('DOMContentLoaded', () => {
             phMediaLink: "https://drive.google.com/... ou lien Imgur, WeTransfer, etc.",
             labelIdeaTitle: "Titre de votre idée ou fonction souhaitée",
             phIdeaTitle: "ex: Option d'imposition en livret, dictée des demi-points...",
-            labelIdeaNeed: "Quel besoin cette idée résoudra-t-elle dans votre flux de travail ?",
+            labelIdeaNeed: "Quel besoin cette idée résoudra-t-elle dans votre flux de travail&nbsp;?",
             phIdeaNeed: "Décrivez votre méthode actuelle et le gain de temps que cela vous apporterait...",
-            labelRating: "Votre évaluation globale",
-            rating1: "1/5 — Insuffisant",
-            rating2: "2/5 — Passable",
-            rating3: "3/5 — Bon outil",
-            rating4: "4/5 — Très satisfaisant & pratique",
-            rating5: "5/5 — Excellent & Indispensable",
-            labelReviewComment: "Votre avis / retour d'expérience",
-            phReviewComment: "Ce que vous appréciez le plus dans l'application, sa fiabilité, sa rapidité...",
-            googleCardTitle: "Votre avis sur Google compte énormément !",
+            googleCardTitle: "Votre avis sur Google compte énormément&nbsp;!",
             googleCardDesc: "Pour soutenir nos outils et partager votre retour avec la communauté des graphistes et ateliers d'imprimerie, publiez directement votre évaluation 5 étoiles sur notre fiche Google officielle.",
             googleCardBtn: "Publier mon avis sur Google (5★) →",
-            googleCalloutTitle: "Vous préférez publier un avis Google public ?",
-            googleCalloutText: "Votre avis sur notre fiche Google officielle renforce la confiance de la communauté créative.",
-            googleCalloutBtn: "Publier mon avis sur Google (5★)",
             labelQuestionSubject: "Objet de votre question",
             phQuestionSubject: "ex: Compatibilité, installation réseau...",
             labelQuestionDetails: "Votre question en détail",
@@ -74,22 +65,23 @@ document.addEventListener('DOMContentLoaded', () => {
             reassuranceText: "Vos informations sont transmises de manière sécurisée par e-mail direct à Laabidi Abdelghani (laabidi.cloud@gmail.com).",
             successTitle: "Message envoyé avec succès",
             successDesc: "Votre message a été transmis directement à Laabidi Abdelghani. Une réponse vous parviendra dans les meilleurs délais sur votre adresse e-mail.",
-            sumProduct: "Projet :",
-            sumType: "Nature :",
+            sumProduct: "Projet&nbsp;:",
+            sumType: "Nature&nbsp;:",
             btnAnother: "Envoyer un autre message",
             btnPortfolio: "Consulter le Portfolio →",
             errRequiredFields: "Veuillez renseigner les champs obligatoires signalés par un astérisque rouge (*).",
             errInvalidEmail: "Veuillez saisir une adresse e-mail valide pour que nous puissions vous répondre.",
-            errFileSize: "Le fichier sélectionné dépasse la taille maximale autorisée de 5 Mo.",
             errNetwork: "Une anomalie est survenue lors de l'envoi. Veuillez vérifier votre connexion ou réessayer."
         },
         ar: {
             heroPill: "مركز التواصل والدعم الفني",
             heroTitle: "الدعم الفني، الملاحظات والمقترحات",
-            heroSubtitle: "الاستمارة الرسمية للتواصل والملاحظات حول برامج Imagin'Art Suite و Wlidi. تتم مراجعة كافة رسائلكم مباشرة من طرف المطور.",
+            heroSubtitle: "الاستمارة الرسمية للتواصل والملاحظات حول برامج Imagin'Art Suite و Pack 3D و Wlidi. تتم مراجعة كافة رسائلكم مباشرة من طرف المطور.",
             step1Label: "اختر البرنامج أو المشروع المعني",
             tagExtension: "إليستريتور",
             suiteDesc: "إضافة أتمتة ما قبل الطباعة، التركيب الطباعي وعلامات القص.",
+            tagPack3d: "تغليف 3D",
+            pack3dDesc: "تصميم قوالب التغليف والعلب بالمقاسات الدقيقة ومعاينتها ثلاثية الأبعاد.",
             tagDesktop: "محمول",
             wlidiDesc: "تطبيق مسك نقط مسار بالصوت للأساتذة الكرام بدون إنترنت.",
             otherTitle: "مشروع أو فكرة أخرى",
@@ -121,20 +113,9 @@ document.addEventListener('DOMContentLoaded', () => {
             phIdeaTitle: "مثال : إضافة خيار المونتاج على شكل كتيب، إملاء أنصاف النقط...",
             labelIdeaNeed: "ما هو الاحتياج الذي ستلبيه هذه الفكرة في عملك ؟",
             phIdeaNeed: "صف طريقتك الحالية والوقت الذي ستوفره لك هذه الميزة...",
-            labelRating: "تقييمك الإجمالي",
-            rating1: "1/5 — غير كافٍ",
-            rating2: "2/5 — مقبول",
-            rating3: "3/5 — أداة جيدة",
-            rating4: "4/5 — مفيد وعملي جداً",
-            rating5: "5/5 — ممتاز ولا غنى عنه",
-            labelReviewComment: "رأيك وانطباعك الصادق",
-            phReviewComment: "أكثر ما يعجبك في التطبيق، دقته، سرعته، اعتماديته...",
             googleCardTitle: "تقييمك على Google يعني لنا الكثير !",
             googleCardDesc: "لدعم أدواتنا ومشاركة تجربتك مع مجتمع المصممين والمطابع، نرجو منك إضافة تقييم 5 نجوم مباشرة على صفحتنا الرسمية في Google.",
             googleCardBtn: "أضف تقييمك على Google (5★) ←",
-            googleCalloutTitle: "هل تفضل كتابة تقييم عام على Google ؟",
-            googleCalloutText: "تقييمك على صفحتنا الرسمية في Google يساعدنا كثيراً ويعزز ثقة مجتمع المصممين والمطابع.",
-            googleCalloutBtn: "أضف تقييمك على Google (5★)",
             labelQuestionSubject: "موضوع السؤال",
             phQuestionSubject: "مثال : التوافق، التثبيت على الشبكة...",
             labelQuestionDetails: "سؤالك بالتفصيل",
@@ -155,7 +136,6 @@ document.addEventListener('DOMContentLoaded', () => {
             btnPortfolio: "تصفح معرض الأعمال (Portfolio) ←",
             errRequiredFields: "يرجى ملء الحقول الإلزامية المشار إليها بالنجمة الحمراء (*).",
             errInvalidEmail: "يرجى إدخال عنوان بريد إلكتروني صحيح للتمكن من الرد عليكم.",
-            errFileSize: "حجم الملف المرفق يتجاوز الحد المسموح به (5 ميغابايت).",
             errNetwork: "تعذر إرسال الرسالة. يرجى التأكد من اتصال الإنترنت والمحاولة مجدداً."
         }
     };
@@ -194,10 +174,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const productCards = document.querySelectorAll('.product-card');
     const typePills = document.querySelectorAll('.type-pill');
 
-    // Rating Stars
-    const starBtns = document.querySelectorAll('.star-btn');
-    const ratingTextBadge = document.getElementById('ratingTextBadge');
-
     // Inputs to monitor for validation removal
     const inputElements = document.querySelectorAll('.form-input, .form-textarea');
     inputElements.forEach(inp => {
@@ -234,7 +210,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         updateStep3Title(selectedFeedbackTypeInput.value);
-        updateRatingBadge(parseInt(selectedRatingInput.value, 10));
     }
 
     if (langToggleBtn) {
@@ -247,6 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ═══ 2. SÉLECTION DU PRODUIT ═══
     const productNames = {
         suite: "Imagin'Art Suite",
+        pack3d: "Imagin'Art Pack 3D",
         wlidi: "Wlidi (وليدي)",
         other: "Autre Projet / Idée"
     };
@@ -332,46 +308,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // ═══ 4. NOTATION PAR ÉTOILES (PANNEAU AVIS) ═══
-    function updateRatingBadge(rating) {
-        const ratingKey = `rating${rating}`;
-        if (ratingTextBadge && translations[currentLang][ratingKey]) {
-            ratingTextBadge.textContent = translations[currentLang][ratingKey];
-        }
-    }
-
-    starBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            const rating = parseInt(btn.getAttribute('data-rating'), 10);
-            selectedRatingInput.value = rating;
-
-            starBtns.forEach(s => {
-                const r = parseInt(s.getAttribute('data-rating'), 10);
-                s.classList.toggle('active', r <= rating);
-            });
-
-            updateRatingBadge(rating);
-        });
-
-        btn.addEventListener('mouseenter', () => {
-            const rating = parseInt(btn.getAttribute('data-rating'), 10);
-            starBtns.forEach(s => {
-                const r = parseInt(s.getAttribute('data-rating'), 10);
-                s.style.color = r <= rating ? '#fbbf24' : 'rgba(255, 255, 255, 0.15)';
-            });
-        });
-
-        btn.addEventListener('mouseleave', () => {
-            const currentRating = parseInt(selectedRatingInput.value, 10);
-            starBtns.forEach(s => {
-                const r = parseInt(s.getAttribute('data-rating'), 10);
-                s.style.color = '';
-                s.classList.toggle('active', r <= currentRating);
-            });
-        });
-    });
-
-    // ═══ 5. SUJET DYNAMIQUE ═══
+    // ═══ 4. SUJET DYNAMIQUE ═══
     function updateEmailSubject() {
         const prod = selectedProductInput.value || "Imagin'Art";
         const type = typeNamesFR[selectedFeedbackTypeInput.value] || "Retour";
@@ -455,8 +392,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     ideaNeedInput.classList.add('input-error');
                     hasError = true;
                 }
-            } else if (type === 'review') {
-                // Le commentaire textuel d'avis est 100% optionnel (la note par étoiles suffit)
             } else if (type === 'question') {
                 const questionSubjectInput = document.getElementById('questionSubject');
                 const questionDetailsInput = document.getElementById('questionDetails');
@@ -512,10 +447,6 @@ document.addEventListener('DOMContentLoaded', () => {
             } else if (type === 'idea') {
                 formData.append('Titre_de_l_idee', document.getElementById('ideaTitle').value.trim());
                 formData.append('Besoin_metier_Gain', document.getElementById('ideaNeed').value.trim());
-            } else if (type === 'review') {
-                formData.append('Evaluation', `${selectedRatingInput.value} / 5 etoiles`);
-                const reviewComment = document.getElementById('reviewComment').value.trim();
-                if (reviewComment) formData.append('Avis_Temoignage', reviewComment);
             } else if (type === 'question') {
                 formData.append('Objet', document.getElementById('questionSubject').value.trim());
                 formData.append('Question_detaillee', document.getElementById('questionDetails').value.trim());

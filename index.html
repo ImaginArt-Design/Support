@@ -4,8 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Imagin'Art — Support, Retours &amp; Suggestions</title>
-    <meta name="description" content="Formulaire officiel de retour utilisateur, signalement de bugs et suggestions pour Imagin'Art Suite, Wlidi et nos solutions logicielles.">
-    
+    <meta name="description" content="Formulaire officiel de retour utilisateur, signalement de bugs et suggestions pour Imagin'Art Suite, Pack 3D, Wlidi et nos solutions logicielles.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://feedback.imaginart-design.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://feedback.imaginart-design.com/">
+    <meta property="og:title" content="Imagin'Art — Support, Retours &amp; Suggestions">
+    <meta property="og:description" content="Signalez un bug, proposez une idée ou laissez un avis pour Imagin'Art Suite, Pack 3D et Wlidi.">
+    <meta property="og:locale" content="fr_MA">
+    <meta property="og:site_name" content="Imagin'Art Support Hub">
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/logo_icon.svg">
     
@@ -15,7 +25,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
@@ -52,7 +62,7 @@
                 <span class="hero-pill" data-i18n="heroPill">Centre de Contact Technique</span>
                 <h1 class="hero-title" data-i18n="heroTitle">Assistance, Retours &amp; Suggestions</h1>
                 <p class="hero-subtitle" data-i18n="heroSubtitle">
-                    Formulaire officiel de transmission pour Imagin'Art Suite, Wlidi et nos solutions logicielles. Vos retours sont directement traités par le concepteur.
+                    Formulaire officiel de transmission pour Imagin'Art Suite, Pack 3D, Wlidi et nos solutions logicielles. Vos retours sont directement traités par le concepteur.
                 </p>
             </div>
 
@@ -96,7 +106,26 @@
                                 <div class="radio-indicator"></div>
                             </div>
 
-                            <!-- Option B : Wlidi -->
+                            <!-- Option B : Pack 3D -->
+                            <div class="product-card" data-product="pack3d" tabindex="0" role="radio" aria-checked="false">
+                                <div class="product-card-icon icon-pack3d">
+                                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                    </svg>
+                                </div>
+                                <div class="product-card-info">
+                                    <div class="product-card-title">
+                                        <span>Imagin'Art Pack 3D</span>
+                                        <span class="product-tag-pill" data-i18n="tagPack3d">Packaging 3D</span>
+                                    </div>
+                                    <p class="product-card-desc" data-i18n="pack3dDesc">Gabarits d'emballages sur mesure et rendu 3D temps réel dans Illustrator.</p>
+                                </div>
+                                <div class="radio-indicator"></div>
+                            </div>
+
+                            <!-- Option C : Wlidi -->
                             <div class="product-card" data-product="wlidi" tabindex="0" role="radio" aria-checked="false">
                                 <div class="product-card-icon">
                                     <img src="assets/wlidi_icon.png" alt="Wlidi" class="wlidi-logo-img">
@@ -217,10 +246,10 @@
                             </div>
 
                             <div class="form-group">
-                                <label for="bugSeverity" class="field-label">
+                                <span class="field-label" id="severityGroupLabel">
                                     <span data-i18n="labelSeverity">Impact du dysfonctionnement</span>
-                                </label>
-                                <div class="severity-cards">
+                                </span>
+                                <div class="severity-cards" role="radiogroup" aria-labelledby="severityGroupLabel">
                                     <label class="severity-item">
                                         <input type="radio" name="severity" value="Bloquant (Crash direct)">
                                         <span class="severity-box sev-high">
@@ -274,7 +303,7 @@
 
                             <div class="form-group">
                                 <label for="ideaNeed" class="field-label">
-                                    <span data-i18n="labelIdeaNeed">Quel besoin cette idée résoudra-t-elle dans votre flux de travail ?</span>
+                                    <span data-i18n="labelIdeaNeed">Quel besoin cette idée résoudra-t-elle dans votre flux de travail&nbsp;?</span>
                                     <span class="required-star" title="Obligatoire">*</span>
                                 </label>
                                 <textarea id="ideaNeed" name="idea_description" class="form-textarea" rows="4" placeholder="Décrivez votre méthode actuelle et le gain de temps que cela vous apporterait..." data-i18n-placeholder="phIdeaNeed"></textarea>
@@ -283,14 +312,14 @@
 
                         <!-- Panneau AVIS GOOGLE DIRECT (100% Google Reviews, sans envoi mail) -->
                         <div id="panelReview" class="dynamic-panel">
-                            <div class="google-review-full-card" style="padding: 28px 22px; border-radius: 20px; background: rgba(212, 175, 55, 0.08); border: 1px solid rgba(212, 175, 55, 0.35); text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
-                                <div style="color: #fbbf24; font-size: 2.2rem; letter-spacing: 4px; margin-bottom: 10px;" aria-hidden="true">★★★★★</div>
-                                <h3 style="font-size: 1.25rem; font-weight: 700; color: #f0d4a0; margin-bottom: 8px;" data-i18n="googleCardTitle">Votre avis sur Google compte énormément !</h3>
-                                <p style="font-size: 0.95rem; color: var(--text-muted); max-width: 520px; margin: 0 auto 22px; line-height: 1.5;" data-i18n="googleCardDesc">
+                            <div class="google-review-full-card">
+                                <div class="google-review-stars" aria-hidden="true">★★★★★</div>
+                                <h3 class="google-review-title" data-i18n="googleCardTitle">Votre avis sur Google compte énormément&nbsp;!</h3>
+                                <p class="google-review-desc" data-i18n="googleCardDesc">
                                     Pour soutenir nos outils et partager votre retour avec la communauté des graphistes et ateliers d'imprimerie, publiez directement votre évaluation 5 étoiles sur notre fiche Google officielle.
                                 </p>
-                                <a href="https://g.page/r/CQN1IYTRR-8mECE/review" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 13px 28px; font-size: 1rem; font-weight: 700; border-radius: 9999px; background: #ffffff; color: #0f172a; text-decoration: none; box-shadow: 0 8px 25px rgba(251, 191, 36, 0.35); transition: transform 0.2s ease;">
-                                    <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+                                <a href="https://g.page/r/CQN1IYTRR-8mECE/review" target="_blank" rel="noopener noreferrer" class="google-review-btn">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
                                     <span data-i18n="googleCardBtn">Publier mon avis sur Google (5★) →</span>
                                 </a>
                             </div>
@@ -383,11 +412,11 @@
 
                     <div class="success-summary-box">
                         <div class="summary-line">
-                            <span class="summary-key" data-i18n="sumProduct">Projet :</span>
+                            <span class="summary-key" data-i18n="sumProduct">Projet&nbsp;:</span>
                             <strong class="summary-val" id="sumProductVal">Imagin'Art Suite</strong>
                         </div>
                         <div class="summary-line">
-                            <span class="summary-key" data-i18n="sumType">Nature :</span>
+                            <span class="summary-key" data-i18n="sumType">Nature&nbsp;:</span>
                             <strong class="summary-val" id="sumTypeVal">Signalement de Bug</strong>
                         </div>
                     </div>
@@ -412,9 +441,10 @@
                     &copy; 2026 <strong>Imagin'Art</strong> — Conçu &amp; Développé par <a href="https://imaginart-design.com/" target="_blank" rel="noopener noreferrer">Laabidi Abdelghani</a>.
                 </p>
                 <div class="footer-links">
-                    <a href="https://g.page/r/CQN1IYTRR-8mECE/review" target="_blank" rel="noopener noreferrer" style="color: #fbbf24; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;"><span>★</span> Avis Google (5★)</a>
+                    <a href="https://g.page/r/CQN1IYTRR-8mECE/review" target="_blank" rel="noopener noreferrer" class="footer-review-link"><span aria-hidden="true">★</span> Avis Google (5★)</a>
                     <a href="https://linktr.ee/imagin.art" target="_blank" rel="noopener noreferrer">Linktree</a>
                     <a href="https://suite.imaginart-design.com/" target="_blank" rel="noopener noreferrer">Imagin'Art Suite</a>
+                    <a href="https://imaginart-design.github.io/ImaginArt-Pack3D/" target="_blank" rel="noopener noreferrer">Pack 3D</a>
                     <a href="https://wlidi.imaginart-design.com/" target="_blank" rel="noopener noreferrer">Wlidi</a>
                 </div>
             </div>
@@ -423,6 +453,6 @@
     </div>
 
     <!-- Application Script -->
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=3"></script>
 </body>
 </html>
