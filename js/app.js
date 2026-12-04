@@ -507,6 +507,52 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Initialisation en Français par défaut
-    setLanguage('fr');
+    // ═══ PRÉ-SÉLECTION DEPUIS L'URL (?app=..., ?type=..., ?lang=...) ═══
+    function applyUrlQueryDefaults() {
+        let params;
+        try {
+            params = new URLSearchParams(window.location.search);
+        } catch (e) {
+            setLanguage('fr');
+            return;
+        }
+
+        const langParam = (params.get('lang') || '').toLowerCase();
+        setLanguage(langParam === 'ar' ? 'ar' : 'fr');
+
+        const rawApp = (params.get('app') || params.get('product') || '').toLowerCase().trim();
+        const aliasMap = {
+            suite: { card: 'suite', version: '' },
+            imagin_suite: { card: 'suite', version: '' },
+            pack3d: { card: 'pack3d', version: '' },
+            pack_3d: { card: 'pack3d', version: '' },
+            wlidi: { card: 'wlidi', version: '' },
+            guideline: { card: 'other', version: "Imagin'Guideline" },
+            centerline: { card: 'other', version: 'CenterlineStudio' },
+            other: { card: 'other', version: '' }
+        };
+
+        if (rawApp && aliasMap[rawApp]) {
+            const target = aliasMap[rawApp];
+            const cardEl = document.querySelector(`.product-card[data-product="${target.card}"]`);
+            if (cardEl) cardEl.click();
+            if (target.version) {
+                selectedProductInput.value = target.version;
+                updateEmailSubject();
+                const bugVerEl = document.getElementById('bugVersion');
+                if (bugVerEl && !bugVerEl.value) {
+                    bugVerEl.value = target.version;
+                }
+            }
+        }
+
+        const rawType = (params.get('type') || '').toLowerCase().trim();
+        if (rawType && panels[rawType]) {
+            const pillEl = document.querySelector(`.type-pill[data-type="${rawType}"]`);
+            if (pillEl) pillEl.click();
+        }
+    }
+
+    // Initialisation avec support des paramètres URL (par défaut en Français)
+    applyUrlQueryDefaults();
 });
